@@ -11,5 +11,5 @@ Contenido del reporte (ZeroTrace_report.txt):
 00:00:00 | ZeroTrace v5.0 – Escaneo profundo en curso...
 00:00:00 | [?] No se pudo escanear servicios (requiere admin)
 00:00:00 | VEREDICTO FINAL: NO, NO ESTÁ HACKEADA
-
+pip install psutil
 <img width="1366" height="768" alt="Captura de pantalla (345)" src="https://github.com/user-attachments/assets/96dcc4da-fb15-4531-b28e-8dadabd74728" />
